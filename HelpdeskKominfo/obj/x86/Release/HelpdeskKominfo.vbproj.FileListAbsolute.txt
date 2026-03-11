@@ -1,0 +1,21 @@
+C:\Users\Hype GLK\AppData\Local\Temporary Projects\HelpdeskKominfo\obj\x86\Release\HelpdeskKominfo.Form1.resources
+C:\Users\Hype GLK\AppData\Local\Temporary Projects\HelpdeskKominfo\obj\x86\Release\HelpdeskKominfo.Resources.resources
+C:\Users\Hype GLK\AppData\Local\Temporary Projects\HelpdeskKominfo\obj\x86\Release\HelpdeskKominfo.vbproj.GenerateResource.Cache
+C:\Users\Hype GLK\AppData\Local\Temporary Projects\HelpdeskKominfo\obj\x86\Release\HelpdeskKominfo.FormMenuUtama.resources
+D:\HELPDESK_KOMINFO\HelpdeskKominfo\HelpdeskKominfo\bin\Release\HelpdeskKominfo.exe
+D:\HELPDESK_KOMINFO\HelpdeskKominfo\HelpdeskKominfo\bin\Release\HelpdeskKominfo.pdb
+D:\HELPDESK_KOMINFO\HelpdeskKominfo\HelpdeskKominfo\bin\Release\HelpdeskKominfo.xml
+D:\HELPDESK_KOMINFO\HelpdeskKominfo\HelpdeskKominfo\obj\x86\Release\HelpdeskKominfo.FormLaporan.resources
+D:\HELPDESK_KOMINFO\HelpdeskKominfo\HelpdeskKominfo\obj\x86\Release\HelpdeskKominfo.FormDashboard.resources
+D:\HELPDESK_KOMINFO\HelpdeskKominfo\HelpdeskKominfo\obj\x86\Release\HelpdeskKominfo.FormDataTeknisi.resources
+D:\HELPDESK_KOMINFO\HelpdeskKominfo\HelpdeskKominfo\obj\x86\Release\HelpdeskKominfo.FormInputTiket.resources
+D:\HELPDESK_KOMINFO\HelpdeskKominfo\HelpdeskKominfo\obj\x86\Release\HelpdeskKominfo.FormLoginn.resources
+D:\HELPDESK_KOMINFO\HelpdeskKominfo\HelpdeskKominfo\obj\x86\Release\HelpdeskKominfo.FormMonitoringTiket.resources
+D:\HELPDESK_KOMINFO\HelpdeskKominfo\HelpdeskKominfo\obj\x86\Release\HelpdeskKominfo.FormDataOPD.resources
+D:\HELPDESK_KOMINFO\HelpdeskKominfo\HelpdeskKominfo\obj\x86\Release\HelpdeskKominfo.FormMenuUtama.resources
+D:\HELPDESK_KOMINFO\HelpdeskKominfo\HelpdeskKominfo\obj\x86\Release\HelpdeskKominfo.FormUpdateStatus.resources
+D:\HELPDESK_KOMINFO\HelpdeskKominfo\HelpdeskKominfo\obj\x86\Release\HelpdeskKominfo.Resources.resources
+D:\HELPDESK_KOMINFO\HelpdeskKominfo\HelpdeskKominfo\obj\x86\Release\HelpdeskKominfo.vbproj.GenerateResource.Cache
+D:\HELPDESK_KOMINFO\HelpdeskKominfo\HelpdeskKominfo\obj\x86\Release\HelpdeskKominfo.exe
+D:\HELPDESK_KOMINFO\HelpdeskKominfo\HelpdeskKominfo\obj\x86\Release\HelpdeskKominfo.xml
+D:\HELPDESK_KOMINFO\HelpdeskKominfo\HelpdeskKominfo\obj\x86\Release\HelpdeskKominfo.pdb

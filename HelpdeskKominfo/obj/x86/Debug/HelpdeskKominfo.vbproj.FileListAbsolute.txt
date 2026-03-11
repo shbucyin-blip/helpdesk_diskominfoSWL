@@ -1,0 +1,29 @@
+C:\Users\Hype GLK\AppData\Local\Temporary Projects\HelpdeskKominfo\obj\x86\Debug\HelpdeskKominfo.Form1.resources
+C:\Users\Hype GLK\AppData\Local\Temporary Projects\HelpdeskKominfo\obj\x86\Debug\HelpdeskKominfo.Resources.resources
+C:\Users\Hype GLK\AppData\Local\Temporary Projects\HelpdeskKominfo\obj\x86\Debug\HelpdeskKominfo.vbproj.GenerateResource.Cache
+C:\Users\Hype GLK\AppData\Local\Temporary Projects\HelpdeskKominfo\bin\Debug\HelpdeskKominfo.exe
+C:\Users\Hype GLK\AppData\Local\Temporary Projects\HelpdeskKominfo\bin\Debug\HelpdeskKominfo.pdb
+C:\Users\Hype GLK\AppData\Local\Temporary Projects\HelpdeskKominfo\bin\Debug\HelpdeskKominfo.xml
+C:\Users\Hype GLK\AppData\Local\Temporary Projects\HelpdeskKominfo\obj\x86\Debug\HelpdeskKominfo.exe
+C:\Users\Hype GLK\AppData\Local\Temporary Projects\HelpdeskKominfo\obj\x86\Debug\HelpdeskKominfo.xml
+C:\Users\Hype GLK\AppData\Local\Temporary Projects\HelpdeskKominfo\obj\x86\Debug\HelpdeskKominfo.pdb
+C:\Users\Hype GLK\AppData\Local\Temporary Projects\HelpdeskKominfo\obj\x86\Debug\HelpdeskKominfo.FormMenuUtama.resources
+C:\Users\Hype GLK\AppData\Local\Temporary Projects\HelpdeskKominfo\obj\x86\Debug\HelpdeskKominfo.FormDashboard.resources
+D:\HELPDESK_KOMINFO\HelpdeskKominfo\HelpdeskKominfo\obj\x86\Debug\HelpdeskKominfo.exe
+D:\HELPDESK_KOMINFO\HelpdeskKominfo\HelpdeskKominfo\obj\x86\Debug\HelpdeskKominfo.xml
+D:\HELPDESK_KOMINFO\HelpdeskKominfo\HelpdeskKominfo\obj\x86\Debug\HelpdeskKominfo.pdb
+D:\HELPDESK_KOMINFO\HelpdeskKominfo\HelpdeskKominfo\obj\x86\Debug\HelpdeskKominfo.FormMenuUtama.resources
+D:\HELPDESK_KOMINFO\HelpdeskKominfo\HelpdeskKominfo\obj\x86\Debug\HelpdeskKominfo.Resources.resources
+D:\HELPDESK_KOMINFO\HelpdeskKominfo\HelpdeskKominfo\obj\x86\Debug\HelpdeskKominfo.vbproj.GenerateResource.Cache
+D:\HELPDESK_KOMINFO\HelpdeskKominfo\HelpdeskKominfo\bin\Debug\HelpdeskKominfo.exe
+D:\HELPDESK_KOMINFO\HelpdeskKominfo\HelpdeskKominfo\bin\Debug\HelpdeskKominfo.pdb
+D:\HELPDESK_KOMINFO\HelpdeskKominfo\HelpdeskKominfo\bin\Debug\HelpdeskKominfo.xml
+D:\HELPDESK_KOMINFO\HelpdeskKominfo\HelpdeskKominfo\obj\x86\Debug\HelpdeskKominfo.FormDataTeknisi.resources
+D:\HELPDESK_KOMINFO\HelpdeskKominfo\HelpdeskKominfo\obj\x86\Debug\HelpdeskKominfo.FormLaporan.resources
+D:\HELPDESK_KOMINFO\HelpdeskKominfo\HelpdeskKominfo\obj\x86\Debug\HelpdeskKominfo.FormDashboard.resources
+D:\HELPDESK_KOMINFO\HelpdeskKominfo\HelpdeskKominfo\obj\x86\Debug\HelpdeskKominfo.FormInputTiket.resources
+D:\HELPDESK_KOMINFO\HelpdeskKominfo\HelpdeskKominfo\obj\x86\Debug\HelpdeskKominfo.FormMonitoringTiket.resources
+D:\HELPDESK_KOMINFO\HelpdeskKominfo\HelpdeskKominfo\obj\x86\Debug\HelpdeskKominfo.vbprojResolveAssemblyReference.cache
+D:\HELPDESK_KOMINFO\HelpdeskKominfo\HelpdeskKominfo\obj\x86\Debug\HelpdeskKominfo.FormDataOPD.resources
+D:\HELPDESK_KOMINFO\HelpdeskKominfo\HelpdeskKominfo\obj\x86\Debug\HelpdeskKominfo.FormUpdateStatus.resources
+D:\HELPDESK_KOMINFO\HelpdeskKominfo\HelpdeskKominfo\obj\x86\Debug\HelpdeskKominfo.FormLoginn.resources
